@@ -33,19 +33,11 @@ python pdfparser.py sample_statement_full.pdf
 The script outputs JSON with the extracted fields:
 
 ```json
-{
+
   "issuer": "Chase",
   "card_last4": "1234",
   "billing_cycle": {"start_date": "2025-09-06", "end_date": "2025-10-05"},
   "payment_due_date": "2025-10-25",
   "total_balance": 1434.56
 }
-```
-
-### Generating a Mock PDF
-
-You can also generate the included mock statement PDF:
-
-```bash
-python generate_mock_pdf.py
 ```
