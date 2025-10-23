@@ -1,5 +1,4 @@
 # Credit Card PDF Parser
-
 This is a Python-based parser that extracts key data from credit card statement PDFs for five major issuers: Chase, American Express, Citi, Bank of America, and Capital One.
 
 ## Features
