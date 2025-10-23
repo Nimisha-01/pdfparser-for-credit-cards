@@ -1,5 +1,8 @@
-## PDF Parser for Credit Cards
+# Credit Card PDF Parser
+
 This is a Python-based parser that extracts key data from credit card statement PDFs for five major issuers: Chase, American Express, Citi, Bank of America, and Capital One.
+
+## Features
 
 * Extracts 5 key data points:
 
@@ -9,31 +12,27 @@ This is a Python-based parser that extracts key data from credit card statement 
   * Payment due date
   * Total balance
 * Handles real-world PDF statement formats
-* Includes a mock statement PDF for testing
-
+  
 ## Requirements
 
 * Python 3.7+
 * pdfplumber
 * python-dateutil
-* reportlab (for mock PDF generation)
 
-## Usage:
+## Usage
 
-### Parsing a PDF
-
-Run the parser script with the path to a PDF:
+Run the parser script with the path to a PDF statement:
 
 ```bash
-python pdfparser.py sample_statement_full.pdf
+python pdfparser.py <pdf_path>
 ```
 
 ### Output
 
-The script outputs JSON with the extracted fields:
+The script prints JSON with the extracted fields:
 
 ```json
-
+{
   "issuer": "Chase",
   "card_last4": "1234",
   "billing_cycle": {"start_date": "2025-09-06", "end_date": "2025-10-05"},
